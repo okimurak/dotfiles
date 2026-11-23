@@ -15,7 +15,12 @@ eval "$(~/.local/bin/mise activate zsh)"
 # ----------------- Alias ---------------------
 
 # Alias Config
-alias ls='eza --icons auto --time-style relative -F always --hyperlink -h --git --git-repos --sort=name'
+# Windows-side apps cannot open eza's file:///home/... hyperlinks under WSL
+if [[ -n "$WSL_DISTRO_NAME" ]]; then
+  alias ls='eza --icons auto --time-style relative -F always -h --git --git-repos --sort=name'
+else
+  alias ls='eza --icons auto --time-style relative -F always --hyperlink -h --git --git-repos --sort=name'
+fi
 # Execute "ls" after "cd"
 chpwd() { ls }
 
