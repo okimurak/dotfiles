@@ -18,7 +18,7 @@ jq          = "1.7.1"
 kubectl     = "1.32.6"
 kubectx     = "0.9.4"
 lazydocker  = "0.24.1"
-node        = "22.14.0"
+node        = ["26.13.1", "22.14.0"]
 "npm:markdownlint-cli2" = { version = "0.18.1", depends = ["node"] }
 "npm:prettier" = { version = "3.8.3", depends = ["node"] }
 peco        = "0.5.11"
