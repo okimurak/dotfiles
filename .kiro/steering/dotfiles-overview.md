@@ -64,6 +64,7 @@ make install
 - コンテナ/K8s: kubectl, kubectx, helm, ctop, lazydocker, stern
 - 言語: node, python, golang
 - ユーティリティ: jq, yq, peco, eza, starship, uv, shellcheck, shfmt, terraform, ffmpeg, gh
+- 暗号化: sops, age (NAS の doco-cd がデプロイする secrets ファイルの暗号化)
 
 ## ツール管理のルール
 

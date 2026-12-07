@@ -105,6 +105,7 @@ make update
   - [Biome](https://biomejs.dev/ja/)
   - [Prettier](https://prettier.io/) : YAML / JSON formatter
 - [peco](https://github.com/peco/peco) : You can search command history by `Ctrl + R`.
+- [SOPS](https://getsops.io/) and [age](https://github.com/FiloSottile/age) : Encrypt the secret files that doco-cd deploys to the NAS (okimurak/nas-container-gitops).
 - Python
   - [uv](https://github.com/astral-sh/uv) : You can use uv to manage Python package if you develop Python project. Also you can execute tools created Python package like as [`AWS MCP Servers`](https://awslabs.github.io/mcp/), `cfn-lint` etc... without install.
 
